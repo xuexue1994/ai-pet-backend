@@ -1,0 +1,13 @@
+export { default as userRouter } from './user';
+export { default as petRouter } from './pet';
+export { default as shopRouter } from './shop';
+export { default as inventoryRouter } from './inventory';
+export { default as tasksRouter } from './tasks';
+export { default as checkinRouter } from './checkin';
+export { default as vipRouter } from './vip';
+export { default as rankingRouter } from './ranking';
+export { default as exchangeRouter } from './exchange';
+export { default as chatRouter } from './chat';
+export { default as photoRouter } from './photo';
+export { default as announcementsRouter } from './announcements';
+export { default as achievementsRouter } from './achievements';
